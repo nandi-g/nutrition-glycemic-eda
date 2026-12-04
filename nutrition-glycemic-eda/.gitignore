@@ -1,0 +1,17 @@
+# Ignore python cache files and build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore python virtual environment
+venv/
+.venv/
+ENV/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore raw/large data files (privacy and size protection)
+data/raw/*
+!data/raw/.gitkeep
